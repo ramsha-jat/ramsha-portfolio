@@ -10,7 +10,8 @@ export default function About() {
         <div style={{ width: "100%", display: "flex", justifyContent: "center" }}>
           <div className="bio-card">
             <div className="bio-card-text">
-              I’m an AI Engineer and Full-Stack AI Developer focused on building scalable, production-ready AI systems that solve real-world problems. With a Master’s degree in Computing Science (Multimedia) from the University of Alberta (GPA 3.8/4.0), I specialize in Artificial Intelligence, Computer Vision, and Human-Centered Systems.
+              I’m an AI Engineer and Full-Stack AI Developer specializing in Generative AI, Large Language Models (LLMs), Computer Vision, and intelligent automation. Currently pursuing a Master's in Computer Science (CGPA: 3.88/4.0) at FAST National University Karachi, I build scalable, production-ready AI solutions that combine cutting-edge research with real-world impact. My expertise spans Retrieval-Augmented Generation (RAG), AI agents, conversational AI, NLP, deep learning, and cloud-native applications, with a passion for creating intelligent systems that are secure, efficient, and user-centric.
+
               <br /><br />
               My mission is to build AI-driven systems and scalable products that bridge innovation with real-world impact.
             </div>
